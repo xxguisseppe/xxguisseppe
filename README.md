@@ -1,4 +1,3 @@
-````markdown
 <!-- Profile README for github.com/xxguisseppe -->
 
 <p align="center">
@@ -11,7 +10,7 @@
   <a href="https://github.com/xxguisseppe">
     <img src="https://img.shields.io/badge/GitHub-xxguisseppe-181717?style=for-the-badge&logo=github" alt="GitHub badge" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/guisseppev-met/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" />
   </a>
   <img src="https://img.shields.io/badge/Location-W%C3%BCrzburg%2C%20Germany-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location badge" />
@@ -213,26 +212,4 @@ I am currently strengthening my portfolio around:
 
 ```text
 Remote Sensing + Geospatial Data Science + Agriculture + Climate Analytics
-````
 
-My goal is to contribute to projects related to **Earth observation, sustainable agriculture, environmental monitoring, climate adaptation, and reproducible geospatial workflows**.
-
----
-
-## 📫 Contact
-
-<p align="center">
-  <a href="https://github.com/xxguisseppe">
-    <img src="https://img.shields.io/badge/GitHub-xxguisseppe-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84CC16,50:2563EB,100:0F766E&height=120&section=footer" alt="Footer banner" />
-</p>
-```
